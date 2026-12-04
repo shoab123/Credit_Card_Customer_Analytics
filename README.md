@@ -30,3 +30,12 @@ Credit card customer dataset containing demographic, financial, transaction, and
 
 ## Project Objective
 To transform raw customer data into meaningful insights that can support business analysis and data-driven decision-making.
+
+
+## Dashboard Preview
+
+### Executive Overview
+![Executive Overview](Executive_Overview.png)
+
+### Customer Behaviour and Credit Risk
+![Customer Behaviour and Credit Risk](Customer_Behaviour_Credit_Risk.png)
